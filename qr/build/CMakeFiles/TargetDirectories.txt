@@ -1,0 +1,3 @@
+/workspace/qr/build/CMakeFiles/qr_tool.dir
+/workspace/qr/build/CMakeFiles/edit_cache.dir
+/workspace/qr/build/CMakeFiles/rebuild_cache.dir
